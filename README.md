@@ -13,6 +13,8 @@
 7. [Множественное наследование и преобразования типов](lessons/07-multiple-inheritance-and-casts/README.md) — независимые интерфейсы, проблема ромба, виртуальная база и приведения вверх, вниз и между ветвями иерархии.
 8. [Фабрики объектов](lessons/08-factories/README.md) — отдельные фабрики продуктов, создание по типу и реестр фабрик с разными параметрами конструкторов.
 9. [SOLID: как оценивать устройство классов](lessons/09-solid/README.md) — пять принципов, примеры нарушений, их последствия и переписывание кода на C++.
+10. [Принципы объектного подхода](lessons/10-oop-principles/README.md) — абстрагирование, инкапсуляция, модульность, иерархия и типизация; обзор параллелизма и сохраняемости.
+11. [Шаблоны в C++](lessons/11-templates/README.md) — шаблоны функций и классов, вывод аргументов, инстанцирование, специализации и `std::tuple`.
 
 ## Как устроен репозиторий
 
@@ -84,14 +86,30 @@ lessons/
 │       ├── README.md
 │       ├── CMakeLists.txt
 │       └── main.cpp
-└── 09-solid/
+├── 09-solid/
+│   ├── README.md
+│   ├── theory/
+│   │   └── 01-…md, 02-…md, 03-…md, 04-…md, 05-…md
+│   └── practice/
+│       ├── README.md
+│       ├── CMakeLists.txt
+│       └── main.cpp, check.h и примеры пяти принципов
+├── 10-oop-principles/
+│   ├── README.md
+│   ├── theory/
+│   │   └── 01-…md, 02-…md, 03-…md, 04-…md, 05-…md, 06-…md, 07-…md
+│   └── practice/
+│       ├── README.md
+│       ├── CMakeLists.txt
+│       └── отдельные примеры семи принципов и check.h
+└── 11-templates/
     ├── README.md
     ├── theory/
-    │   └── 01-…md, 02-…md, 03-…md, 04-…md, 05-…md
+    │   └── 01-…md, 02-…md, 03-…md, 04-…md, 05-…md, 06-array-examples.md
     └── practice/
         ├── README.md
         ├── CMakeLists.txt
-        └── main.cpp, check.h и примеры пяти принципов
+        └── main.cpp, examples.h и array_examples.cpp
 ```
 
 Для сборки открывайте в VS Code папку конкретного проекта с `CMakeLists.txt`. В первом занятии это одна из двух версий внутри `practice`, в остальных — сама папка `practice`.
